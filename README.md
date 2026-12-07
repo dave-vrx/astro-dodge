@@ -14,7 +14,7 @@ Scores are sent to the free, anonymous MantleDB JSON API from the browser. The d
 
 ## Deploy
 
-The included GitHub Actions workflow publishes the repository root to GitHub Pages on each push to main. In repository settings, set Pages source to **GitHub Actions** if it is not selected automatically.
+To publish, open repository Settings → Pages, choose **Deploy from a branch**, then select **main** and **/(root)**. GitHub Pages will serve the repository root at the URL above.
 
 ## Controls
 
